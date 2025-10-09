@@ -1,0 +1,312 @@
+/* Theme Styles for Task Management App */
+
+/* Light Theme (Default) */
+[data-theme="light"] {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8f9fa;
+    --bg-tertiary: #e9ecef;
+    --text-primary: #212529;
+    --text-secondary: #6c757d;
+    --text-muted: #adb5bd;
+    --border-color: #dee2e6;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --card-bg: #ffffff;
+    --modal-bg: #ffffff;
+    --input-bg: #ffffff;
+    --navbar-bg: #0d6efd;
+    --navbar-text: #ffffff;
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+    --bg-primary: #1a1a1a;
+    --bg-secondary: #2d2d2d;
+    --bg-tertiary: #404040;
+    --text-primary: #f8f9fa;
+    --text-secondary: #adb5bd;
+    --text-muted: #6c757d;
+    --border-color: #495057;
+    --shadow-color: rgba(0, 0, 0, 0.3);
+    --card-bg: #2d2d2d;
+    --modal-bg: #2d2d2d;
+    --input-bg: #404040;
+    --navbar-bg: #0d6efd;
+    --navbar-text: #ffffff;
+}
+
+/* Apply Theme Variables */
+body {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Card Styles */
+.card {
+    background-color: var(--card-bg);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+/* Modal Styles */
+.modal-content {
+    background-color: var(--modal-bg);
+    color: var(--text-primary);
+}
+
+.modal-header {
+    background-color: var(--navbar-bg);
+    color: var(--navbar-text);
+}
+
+/* Form Styles */
+.form-control {
+    background-color: var(--input-bg);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.form-control:focus {
+    background-color: var(--input-bg);
+    border-color: var(--primary-color);
+    color: var(--text-primary);
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.form-select {
+    background-color: var(--input-bg);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.form-select:focus {
+    background-color: var(--input-bg);
+    border-color: var(--primary-color);
+    color: var(--text-primary);
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Navbar Styles */
+.navbar {
+    background-color: var(--navbar-bg) !important;
+}
+
+.navbar-dark .navbar-brand,
+.navbar-dark .navbar-nav .nav-link {
+    color: var(--navbar-text);
+}
+
+/* Task Card Styles */
+.task-card {
+    background-color: var(--card-bg);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.task-card.completed {
+    background-color: var(--bg-tertiary);
+}
+
+/* Task Meta Styles */
+.task-meta {
+    color: var(--text-secondary);
+}
+
+/* Task Description Styles */
+.task-description {
+    color: var(--text-secondary);
+}
+
+/* Dashboard Styles */
+.dashboard-card {
+    background-color: var(--card-bg);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.stat-card {
+    background-color: var(--card-bg);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+/* Filter Section Styles */
+.filter-section {
+    background-color: var(--card-bg);
+    border-color: var(--border-color);
+}
+
+/* Priority and Category Badges */
+.priority-badge,
+.category-badge {
+    background-color: var(--bg-tertiary);
+}
+
+/* Subtask Styles */
+.subtasks-container {
+    border-left-color: var(--border-color);
+}
+
+.subtask-text.completed {
+    color: var(--text-muted);
+}
+
+/* Empty State Styles */
+.empty-state {
+    color: var(--text-secondary);
+}
+
+/* Form Label Styles */
+.form-label {
+    color: var(--text-primary);
+}
+
+/* Button Styles */
+.btn-secondary {
+    background-color: var(--bg-tertiary);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.btn-outline-secondary {
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.btn-outline-secondary:hover {
+    background-color: var(--bg-tertiary);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+    background-color: transparent;
+    border-color: var(--navbar-text);
+    color: var(--navbar-text);
+}
+
+.theme-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Dark Theme Specific Adjustments */
+[data-theme="dark"] .task-card.priority-high {
+    border-left-color: #ff6b6b;
+}
+
+[data-theme="dark"] .task-card.priority-medium {
+    border-left-color: #ffd43b;
+}
+
+[data-theme="dark"] .task-card.priority-low {
+    border-left-color: #51cf66;
+}
+
+[data-theme="dark"] .priority-high {
+    background-color: rgba(255, 107, 107, 0.2);
+    color: #ff6b6b;
+}
+
+[data-theme="dark"] .priority-medium {
+    background-color: rgba(255, 212, 59, 0.2);
+    color: #ffd43b;
+}
+
+[data-theme="dark"] .priority-low {
+    background-color: rgba(81, 207, 102, 0.2);
+    color: #51cf66;
+}
+
+[data-theme="dark"] .due-date.overdue {
+    color: #ff6b6b;
+}
+
+[data-theme="dark"] .due-date.due-soon {
+    color: #ffd43b;
+}
+
+[data-theme="dark"] .due-date.upcoming {
+    color: #74c0fc;
+}
+
+/* Chart Styles for Dark Theme */
+[data-theme="dark"] canvas {
+    filter: invert(1) hue-rotate(180deg);
+}
+
+/* Scrollbar Styles for Dark Theme */
+[data-theme="dark"] ::-webkit-scrollbar-track {
+    background: var(--bg-tertiary);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+    background: var(--text-muted);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+    background: var(--text-secondary);
+}
+
+/* System Theme Preference */
+@media (prefers-color-scheme: dark) {
+    [data-theme="auto"] {
+        --bg-primary: #1a1a1a;
+        --bg-secondary: #2d2d2d;
+        --bg-tertiary: #404040;
+        --text-primary: #f8f9fa;
+        --text-secondary: #adb5bd;
+        --text-muted: #6c757d;
+        --border-color: #495057;
+        --shadow-color: rgba(0, 0, 0, 0.3);
+        --card-bg: #2d2d2d;
+        --modal-bg: #2d2d2d;
+        --input-bg: #404040;
+        --navbar-bg: #0d6efd;
+        --navbar-text: #ffffff;
+    }
+}
+
+/* Theme Transition Animation */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Focus Styles for Accessibility */
+.form-control:focus,
+.form-select:focus,
+.btn:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+    [data-theme="dark"] {
+        --bg-primary: #000000;
+        --bg-secondary: #1a1a1a;
+        --bg-tertiary: #333333;
+        --text-primary: #ffffff;
+        --text-secondary: #cccccc;
+        --text-muted: #999999;
+        --border-color: #666666;
+    }
+    
+    [data-theme="light"] {
+        --bg-primary: #ffffff;
+        --bg-secondary: #f0f0f0;
+        --bg-tertiary: #e0e0e0;
+        --text-primary: #000000;
+        --text-secondary: #333333;
+        --text-muted: #666666;
+        --border-color: #999999;
+    }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+}

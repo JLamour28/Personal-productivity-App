@@ -174,7 +174,7 @@ class FilterEngine {
             
             switch (dueDateFilter) {
                 case 'overdue':
-                    return dueDate < today && !task.completed;
+                    return dueDate < today;
                 case 'today':
                     return dueDate.getTime() === today.getTime();
                 case 'tomorrow':

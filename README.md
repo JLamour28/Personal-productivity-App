@@ -20,7 +20,7 @@ A simple but powerful task management web application to help you stay organized
 
 ## Demo
 
-[Live Demo Link](https://yourusername.github.io/task-manager/) (Replace with your actual demo link)
+[Live Demo Link](https://jlamour28.github.io/Personal-productivity-App/) (Replace with your actual demo link)
 
 ## Getting Started
 
@@ -33,12 +33,12 @@ A simple but powerful task management web application to help you stay organized
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/task-manager.git
+   git clone https://github.com/JLamour28/Personal-productivity-App.git
    ```
 
 2. Navigate to the project directory:
    ```bash
-   cd task-manager
+   cd Personal-productivity-App
    ```
 
 3. Open `index.html` in your web browser:
@@ -101,7 +101,7 @@ That's it! The app is ready to use.
 ## Project Structure
 
 ```
-task-manager/
+Personal-productivity-App/
 ├── index.html          # Main HTML file
 ├── css/
 │   ├── style.css       # Custom styles
@@ -189,7 +189,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Support
 
 If you encounter any issues or have questions:
-1. Check the [Issues](https://github.com/yourusername/task-manager/issues) page
+1. Check the [Issues](https://github.com/JLamour28/Personal-productivity-App/issues) page
 2. Create a new issue with detailed information
 3. Include browser version and steps to reproduce
 

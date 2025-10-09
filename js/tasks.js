@@ -167,7 +167,14 @@ class TaskManager {
             return null;
         }
 
-        return this.updateTask(taskId, { completed: !task.completed });
+        const updatedTask = this.updateTask(taskId, { completed: !task.completed });
+        
+        // Send a specific event for task completion toggle
+        if (updatedTask) {
+            this.notifyListeners('taskToggled', updatedTask);
+        }
+        
+        return updatedTask;
     }
 
     /**

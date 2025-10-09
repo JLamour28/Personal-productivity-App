@@ -113,6 +113,7 @@ class TaskApp {
             case 'taskUpdated':
             case 'taskDeleted':
             case 'tasksReordered':
+            case 'taskToggled':  // Added this case for task completion toggle
                 this.renderTasks();
                 this.updateStatistics();
                 this.updateDashboard();
@@ -271,6 +272,9 @@ class TaskApp {
         if (updatedTask) {
             const message = updatedTask.completed ? 'Task marked as completed' : 'Task marked as pending';
             this.uiManager.showSuccess(message);
+            
+            // Trigger a custom event to ensure UI updates
+            this.taskManager.notifyListeners('taskToggled', updatedTask);
         }
     }
 

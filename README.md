@@ -20,7 +20,7 @@ A simple but powerful task management web application to help you stay organized
 
 ## Demo
 
-[Live Demo Link](https://jlamour28.github.io/Personal-productivity-App/) (Replace with your actual demo link)
+[Live Demo Link]
 
 ## Getting Started
 

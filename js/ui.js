@@ -183,6 +183,9 @@ class UIManager {
 
         // Add event listeners to task elements
         this.setupTaskEventListeners();
+        
+        // Re-setup filter listeners to ensure they work with the new content
+        this.setupFilterListeners();
     }
 
     /**

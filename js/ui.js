@@ -389,8 +389,8 @@ class UIManager {
         };
 
         Object.keys(elements).forEach(key => {
-            if (elements[key] && stats[key] !== undefined) {
-                elements[key].textContent = stats[key];
+            if (elements[key] && (stats[key] !== undefined || stats[key.replace('Tasks', '')] !== undefined)) {
+                elements[key].textContent = stats[key] !== undefined ? stats[key] : stats[key.replace('Tasks', '')];
             }
         });
     }
